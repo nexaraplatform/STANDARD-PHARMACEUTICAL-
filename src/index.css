@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#F0F2F5] text-slate-900 overflow-x-hidden transition-colors duration-300;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply backdrop-blur-md bg-white/70 border border-white/20;
+  }
+
+  .glass-dark {
+    @apply backdrop-blur-md bg-executive-green/80 border border-white/10;
+  }
+
+  .neumorphic-card {
+    @apply bg-[#F0F2F5] shadow-neumorphic rounded-3xl;
+  }
+
+  .neumorphic-inset-card {
+    @apply bg-[#F0F2F5] shadow-neumorphic-inset rounded-3xl;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-executive-green/20 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-executive-green/40;
+}
+
+/* RTL Support */
+[dir="rtl"] {
+  font-family: 'Vazirmatn', sans-serif;
+}
